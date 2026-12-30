@@ -14,7 +14,33 @@ A Gantt-style planner for timing big meals, such as Christmas dinner. Lay out ea
   <img alt="The same plan on a phone" src="docs/screenshots/phone-light.png" width="300">
 </picture>
 
-The screenshots show the demo plans from `npm run demo`. They follow your GitHub theme, light or dark, like the app itself.
+During a live run, an alarm rings until you silence it (left), and the kitchen view shows what to do now (right):
+
+<img src="docs/screenshots/phones.png" alt="Two phone screens: a red Silence button over a Start now alert, and the kitchen view in dark mode" width="560">
+
+The screenshots show the demo plans from `npm run demo`. The two above with light and dark versions follow your GitHub theme, like the app itself.
+
+## More screenshots
+
+**Plans and templates**, with My kitchen, export and import:
+
+![The plan list: two plans and a template, each with export and delete buttons, plus import and export-all](docs/screenshots/plan-list.png)
+
+**Editing a task**: timing, what equipment it uses, what it starts after, and whether it needs someone's hands:
+
+<img src="docs/screenshots/task-editor.png" alt="The task editor for Roast potatoes: group, oven and temperature, start and duration, the tasks it starts after, and a hands-off tick box" width="420">
+
+**Critical path** (dark mode): the chain of tasks that decides when dinner is ready:
+
+![The Christmas dinner timeline in dark mode with the turkey chain outlined and the other tasks dimmed](docs/screenshots/critical-path-dark.png)
+
+**Kitchen view** on a larger screen (dark mode): what to do now, with time left, and what's next:
+
+![The kitchen view in dark mode: Roast turkey with a large countdown and a Done button, and the next four tasks with countdowns](docs/screenshots/kitchen-view-dark.png)
+
+**Printout**: the whole timeline on one page, then a timed checklist:
+
+<img src="docs/screenshots/print.png" alt="Two printed A4 pages: the Christmas dinner timeline, and a checklist with tick boxes, times, dishes and notes" width="640">
 
 ## Why
 
@@ -165,7 +191,7 @@ Pushing to `master` runs the tests and publishes `ghcr.io/nick-a-louse/cooking-p
 
 ```
 .github/workflows/build.yml   CI: test → build → push to ghcr.io
-docs/screenshots/             the pictures in this README (light and dark, desktop and phone)
+docs/screenshots/             the pictures in this README
 Dockerfile                    two-stage image: builds the client, runs the server as 1003:1006
 docker-compose.yml            what runs on the server (/srv/cooking-planner)
 .env.example                  every setting, commented
